@@ -1,0 +1,34 @@
+PROJECT PROMPT: CoinDesk Bitcoin Price Dashboard
+
+Build a Python Flask web dashboard that:
+1. Fetches Bitcoin price data from CoinDesk API (https://api.coindesk.com/v1/bpi/currentprice.json)
+2. Stores data in SQL Server database (CoinDeskDB) with 20+ columns
+3. Provides interactive dashboard with:
+   - Statistics cards (total records, latest rate, average, min, max)
+   - "Pull Data" button to fetch and store new data from API
+   - Data table showing recent records
+   - Refresh functionality
+
+Tech Stack:
+- Backend: Python Flask
+- Database: SQL Server (pyodbc)
+- Frontend: HTML, CSS, JavaScript
+- API: CoinDesk REST API
+
+Database Table (bitcoin_prices):
+- 22 columns including: id, timestamps, chart info, USD/GBP/EUR rates (code, symbol, rate string, rate float, description)
+- Indexes on timestamp and rate columns
+
+Key Features:
+- One-click data pull from API
+- Real-time statistics
+- SQL practice ready with 20+ columns
+- Error handling for API and database operations
+
+Files:
+- app.py: Flask application
+- database_setup.sql: Database creation script
+- templates/dashboard.html: Dashboard UI
+- test_connection.py: Connection test utility
+- requirements.txt: Python dependencies
+
